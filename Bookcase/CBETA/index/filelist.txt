@@ -1,4 +1,4 @@
-wordindex.ndx,1516478,https://drive.google.com/uc?id=1S_a3DWOzjYcg0rdpuy8ZtTJtTcRMJ2ek&export=download
-wordindex_o.ndx,1570705,https://drive.google.com/uc?id=19nF0C1dXxh8ZKJb89DGOZzvA8ZLZHZm6&export=download
-main.ndx,658195937,https://drive.usercontent.google.com/download?id=1_0UyfogQaGcjw6wCA2Erau6hr9_UPnlm&export=download&confirm=t
-main_o.ndx,664385166,https://drive.usercontent.google.com/download?id=1eCoux8JdrPiAZCGfKCQmarBS37i2JG6K&export=download&confirm=t
+wordindex.ndx,1517707,https://drive.google.com/uc?id=12cGD5LEzemurAmbpUGcInXrM9wU7Rt_Y&export=download
+wordindex_o.ndx,1571911,https://drive.google.com/uc?id=1R8zgf9Z1yRnKmMsbKA3wu_EF2Fqv2nbk&export=download
+main.ndx,658884937,https://drive.usercontent.google.com/download?id=128jn6jCJOnEGGf2wxV719StlR9GJilVE&export=download&confirm=t
+main_o.ndx,665071455,https://drive.usercontent.google.com/download?id=1Tccmq4HG14Yla9QHuPKz5XMvFhCJdDst&export=download&confirm=t
